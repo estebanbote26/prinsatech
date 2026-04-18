@@ -14,11 +14,11 @@ public class ProductSubcategory {
     @Column(length = 150)
     private String description;
 
-    @ManyToOne(optional = false)
+    @ManyToOne //(optional = false)
     @JoinColumn(name = "category_id", nullable = false)
     private ProductCategory category;
 
-
+    
     @Column(name = "company_id", nullable = false)
     private Long companyId;
 
@@ -28,11 +28,11 @@ public class ProductSubcategory {
     public Long getId() {
         return id;
     }
-
+    
     public void setId(Long id) {
         this.id = id;
     }
-
+    
     public String getName() {
         return name;
     }
@@ -48,15 +48,23 @@ public class ProductSubcategory {
     public void setDescription(String description) {
         this.description = description;
     }
-
+    
     public Long getCompanyId() {
         return companyId;
     }
-
+    
     public void setCompanyId(Long companyId) {
         this.companyId = companyId;
     }
+    
+    public ProductCategory getCategory() {
+        return category;
+    }
 
+    public void setCategory(ProductCategory category) {
+        this.category = category;
+    }
+    
     public boolean isActive() {
         return active;
     }

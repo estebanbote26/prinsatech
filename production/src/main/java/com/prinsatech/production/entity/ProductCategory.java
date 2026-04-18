@@ -25,7 +25,8 @@ public class ProductCategory {
 
     @JsonIgnore
     @OneToMany(mappedBy = "category", cascade = CascadeType.ALL, orphanRemoval = true)
-    private List<ProductSubcategory> productSubcategories;
+    private List<ProductSubcategory> productSubcategories; 
+
 
     public Long getId() {
         return id;
@@ -67,4 +68,12 @@ public class ProductCategory {
         this.active = active;
     }
 
+        public List<ProductSubcategory> getProductSubcategories() {
+        return productSubcategories;
+    }
+
+    public void setProductSubcategories(List<ProductSubcategory> productSubcategories) {
+        this.productSubcategories = productSubcategories;
+    }
+    
 }

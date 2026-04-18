@@ -1,4 +1,4 @@
-package com.prinsatech.production.entity;
+/* package com.prinsatech.production.entity;
 import jakarta.persistence.*;
 import java.util.List; 
 import java.math.BigDecimal; 
@@ -20,3 +20,4 @@ public class Product {
     
 
 }
+ */

@@ -1,4 +1,4 @@
-package com.prinsatech.production.entity;
+/* package com.prinsatech.production.entity;
 import jakarta.persistence.*;
 
 
@@ -67,3 +67,4 @@ public class UnitOfMeasure {
 
 
 }
+ */

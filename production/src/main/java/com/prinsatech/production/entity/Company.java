@@ -1,6 +1,8 @@
 package com.prinsatech.production.entity;
 import jakarta.persistence.*;
-import java.time.LocalDateTime; 
+import java.time.LocalDateTime;
+
+import com.prinsatech.production.enums.TaxIdType; 
 
 @Entity
 @Table(name = "Company")
@@ -11,6 +13,10 @@ public class Company {
 
     @Column(nullable = false, length = 150)
     private String name;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "tax_id_type", nullable = true)
+    private TaxIdType taxIdType;
 
     @Column(nullable = false, length = 20)
     private String taxId;
@@ -46,6 +52,14 @@ public class Company {
 
     public String getName() {
         return name;
+    }
+
+    public TaxIdType getTaxIdType() {
+        return taxIdType;
+    }
+
+    public void setTaxIdType(TaxIdType taxIdType) {
+        this.taxIdType = taxIdType;
     }
 
     public void setName(String name) {

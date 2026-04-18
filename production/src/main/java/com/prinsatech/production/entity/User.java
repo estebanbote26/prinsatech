@@ -1,4 +1,4 @@
-package com.prinsatech.production.entity;
+/* package com.prinsatech.production.entity;
 import java.lang.annotation.Inherited;
 import java.time.LocalDateTime;
 import javax.annotation.processing.Generated;
@@ -65,3 +65,4 @@ public class User {
 }
 
 
+ */

@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/prodinsales
+    url: jdbc:postgresql://localhost:5432/prinsatech
     username: postgres
     password: Walo8842.
   security:
